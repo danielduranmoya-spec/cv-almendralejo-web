@@ -2,7 +2,7 @@
  "masculino": {
   "club": "CV Almendralejo",
   "corto": "CV Almendralejo",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "totalJornadas": 22,
   "partidos": [
    {
@@ -91,7 +91,9 @@
     "h": "19:00",
     "rival": "Rotogal Boiro Voleibol",
     "casa": false,
-    "sede": "Pabellón A Cachada"
+    "sede": "Pabellón A Cachada",
+    "res": "P",
+    "marc": "2-3"
    },
    {
     "j": 10,
@@ -201,21 +203,21 @@
   "clasif": [
    [
     "Asisa Tarragona SPiSP",
-    18,
-    8,
-    7
+    21,
+    9,
+    8
    ],
    [
     "Textil Santanderina",
-    18,
-    8,
-    7
+    21,
+    9,
+    8
    ],
    [
     "Indescar Zaragoza",
-    17,
-    8,
-    5
+    20,
+    9,
+    6
    ],
    [
     "Grupo Egido Pinto",
@@ -226,31 +228,31 @@
    [
     "Anaya Mayurqa Vóley Palma",
     15,
-    8,
+    9,
     5
    ],
    [
     "CVA Extremadura Tránsitos Suroeste",
-    14,
-    8,
+    15,
+    9,
     4
    ],
    [
     "Rotogal Boiro Voleibol",
-    12,
-    8,
-    4
+    14,
+    9,
+    5
    ],
    [
     "Club Vigo Voleibol",
-    11,
-    8,
-    4
+    13,
+    9,
+    5
    ],
    [
     "Bus Leader San Roque",
     9,
-    8,
+    9,
     4
    ],
    [
@@ -261,18 +263,18 @@
    ],
    [
     "UBE L´Illa Grau",
-    4,
-    8,
+    5,
+    9,
     1
    ],
    [
     "Barça Voleibol",
     2,
-    8,
+    9,
     0
    ]
   ],
-  "clasifNota": "tras 8 jornadas",
+  "clasifNota": "tras 9 jornadas",
   "fuente": "https://rfevb-web.dataproject.com/CompetitionStandings.aspx?ID=167&PID=203",
   "fuenteNombre": "RFEVB",
   "calendarioUrl": "https://rfevb-web.dataproject.com/CompetitionMatches.aspx?ID=167&PID=203"
@@ -280,7 +282,7 @@
  "femenino": {
   "club": "CV Almendralejo",
   "corto": "CV Almendralejo",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "partidos": [
    {
     "j": 1,
