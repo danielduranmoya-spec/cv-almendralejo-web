@@ -2,7 +2,7 @@
  "masculino": {
   "club": "CV Almendralejo",
   "corto": "CV Almendralejo",
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "totalJornadas": 22,
   "partidos": [
    {
@@ -221,9 +221,9 @@
    ],
    [
     "Grupo Egido Pinto",
-    16,
-    8,
-    5
+    18,
+    9,
+    6
    ],
    [
     "Anaya Mayurqa Vóley Palma",
@@ -257,8 +257,8 @@
    ],
    [
     "Arona Spring In Motion",
-    8,
-    8,
+    9,
+    9,
     2
    ],
    [
@@ -282,7 +282,7 @@
  "femenino": {
   "club": "CV Almendralejo",
   "corto": "CV Almendralejo",
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "partidos": [
    {
     "j": 1,
