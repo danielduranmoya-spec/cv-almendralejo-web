@@ -2,7 +2,7 @@
  "masculino": {
   "club": "CV Almendralejo",
   "corto": "CV Almendralejo",
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "totalJornadas": 22,
   "partidos": [
    {
@@ -282,7 +282,7 @@
  "femenino": {
   "club": "CV Almendralejo",
   "corto": "CV Almendralejo",
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "partidos": [
    {
     "j": 1,
@@ -327,10 +327,10 @@
    {
     "j": 5,
     "f": "2026-12-13",
-    "h": null,
+    "h": "21:15",
     "rival": "Club Pacense Voleibol Senior B",
     "casa": false,
-    "sede": "P. Municipal"
+    "sede": "Pabellón Juancho Pérez"
    }
   ],
   "clasif": [
