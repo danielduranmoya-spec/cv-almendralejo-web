@@ -2,7 +2,7 @@
  "masculino": {
   "club": "CV Almendralejo",
   "corto": "CV Almendralejo",
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "totalJornadas": 22,
   "partidos": [
    {
@@ -202,13 +202,13 @@
   ],
   "clasif": [
    [
-    "Asisa Tarragona SPiSP",
-    21,
-    9,
-    8
+    "Textil Santanderina",
+    24,
+    10,
+    9
    ],
    [
-    "Textil Santanderina",
+    "Asisa Tarragona SPiSP",
     21,
     9,
     8
@@ -216,19 +216,25 @@
    [
     "Indescar Zaragoza",
     20,
-    9,
+    10,
     6
    ],
    [
     "Grupo Egido Pinto",
     18,
-    9,
+    10,
+    6
+   ],
+   [
+    "Club Vigo Voleibol",
+    16,
+    10,
     6
    ],
    [
     "Anaya Mayurqa Vóley Palma",
     15,
-    9,
+    10,
     5
    ],
    [
@@ -240,26 +246,20 @@
    [
     "Rotogal Boiro Voleibol",
     14,
-    9,
-    5
-   ],
-   [
-    "Club Vigo Voleibol",
-    13,
-    9,
+    10,
     5
    ],
    [
     "Bus Leader San Roque",
-    9,
-    9,
-    4
+    12,
+    10,
+    5
    ],
    [
     "Arona Spring In Motion",
-    9,
-    9,
-    2
+    12,
+    10,
+    3
    ],
    [
     "UBE L´Illa Grau",
@@ -274,7 +274,7 @@
     0
    ]
   ],
-  "clasifNota": "tras 9 jornadas",
+  "clasifNota": "tras 10 jornadas",
   "fuente": "https://rfevb-web.dataproject.com/CompetitionStandings.aspx?ID=167&PID=203",
   "fuenteNombre": "RFEVB",
   "calendarioUrl": "https://rfevb-web.dataproject.com/CompetitionMatches.aspx?ID=167&PID=203"
