@@ -101,7 +101,9 @@
     "h": "12:00",
     "rival": "Asisa Tarragona SPiSP",
     "casa": true,
-    "sede": "Pabellón San Roque"
+    "sede": "Pabellón San Roque",
+    "res": "G",
+    "marc": "3-1"
    },
    {
     "j": 11,
@@ -210,7 +212,7 @@
    [
     "Asisa Tarragona SPiSP",
     21,
-    9,
+    10,
     8
    ],
    [
@@ -226,6 +228,12 @@
     6
    ],
    [
+    "CVA Extremadura Tránsitos Suroeste",
+    18,
+    10,
+    5
+   ],
+   [
     "Club Vigo Voleibol",
     16,
     10,
@@ -236,12 +244,6 @@
     15,
     10,
     5
-   ],
-   [
-    "CVA Extremadura Tránsitos Suroeste",
-    15,
-    9,
-    4
    ],
    [
     "Rotogal Boiro Voleibol",
@@ -262,16 +264,16 @@
     3
    ],
    [
-    "UBE L´Illa Grau",
+    "Barça Voleibol",
     5,
-    9,
+    10,
     1
    ],
    [
-    "Barça Voleibol",
-    2,
-    9,
-    0
+    "UBE L´Illa Grau",
+    5,
+    10,
+    1
    ]
   ],
   "clasifNota": "tras 10 jornadas",
