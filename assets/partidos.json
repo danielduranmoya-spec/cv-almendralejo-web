@@ -2,7 +2,7 @@
  "masculino": {
   "club": "CV Almendralejo",
   "corto": "CV Almendralejo",
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "totalJornadas": 22,
   "partidos": [
    {
@@ -111,7 +111,7 @@
     "h": "17:00",
     "rival": "Grupo Egido Pinto",
     "casa": false,
-    "sede": "Pab. Príncipe de Asturias"
+    "sede": "Pabellón Príncipe de Asturias"
    },
    {
     "j": 12,
