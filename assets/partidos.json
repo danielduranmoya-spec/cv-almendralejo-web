@@ -210,16 +210,22 @@
     9
    ],
    [
+    "Indescar Zaragoza",
+    22,
+    11,
+    7
+   ],
+   [
     "Asisa Tarragona SPiSP",
     21,
     10,
     8
    ],
    [
-    "Indescar Zaragoza",
-    20,
-    10,
-    6
+    "Club Vigo Voleibol",
+    19,
+    11,
+    7
    ],
    [
     "Grupo Egido Pinto",
@@ -234,12 +240,6 @@
     5
    ],
    [
-    "Club Vigo Voleibol",
-    16,
-    10,
-    6
-   ],
-   [
     "Anaya Mayurqa Vóley Palma",
     15,
     10,
@@ -248,7 +248,7 @@
    [
     "Rotogal Boiro Voleibol",
     14,
-    10,
+    11,
     5
    ],
    [
@@ -264,19 +264,19 @@
     3
    ],
    [
-    "Barça Voleibol",
-    5,
-    10,
+    "UBE L´Illa Grau",
+    6,
+    11,
     1
    ],
    [
-    "UBE L´Illa Grau",
+    "Barça Voleibol",
     5,
     10,
     1
    ]
   ],
-  "clasifNota": "tras 10 jornadas",
+  "clasifNota": "tras 11 jornadas",
   "fuente": "https://rfevb-web.dataproject.com/CompetitionStandings.aspx?ID=167&PID=203",
   "fuenteNombre": "RFEVB",
   "calendarioUrl": "https://rfevb-web.dataproject.com/CompetitionMatches.aspx?ID=167&PID=203"
