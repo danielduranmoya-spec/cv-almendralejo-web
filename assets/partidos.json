@@ -111,7 +111,9 @@
     "h": "17:00",
     "rival": "Grupo Egido Pinto",
     "casa": false,
-    "sede": "Pabellón Príncipe de Asturias"
+    "sede": "Pabellón Príncipe de Asturias",
+    "res": "P",
+    "marc": "2-3"
    },
    {
     "j": 12,
@@ -222,34 +224,34 @@
     7
    ],
    [
+    "Grupo Egido Pinto",
+    20,
+    11,
+    7
+   ],
+   [
     "Club Vigo Voleibol",
     19,
     11,
     7
    ],
    [
-    "Grupo Egido Pinto",
-    18,
-    10,
-    6
+    "CVA Extremadura Tránsitos Suroeste",
+    19,
+    11,
+    5
    ],
    [
-    "CVA Extremadura Tránsitos Suroeste",
+    "Anaya Mayurqa Vóley Palma",
     18,
-    10,
-    5
+    11,
+    6
    ],
    [
     "Bus Leader San Roque",
     15,
     11,
     6
-   ],
-   [
-    "Anaya Mayurqa Vóley Palma",
-    15,
-    10,
-    5
    ],
    [
     "Rotogal Boiro Voleibol",
@@ -272,7 +274,7 @@
    [
     "Barça Voleibol",
     5,
-    10,
+    11,
     1
    ]
   ],
