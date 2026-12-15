@@ -2,7 +2,7 @@
  "masculino": {
   "club": "CV Almendralejo",
   "corto": "CV Almendralejo",
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-15",
   "totalJornadas": 22,
   "partidos": [
    {
@@ -121,7 +121,7 @@
     "h": "19:30",
     "rival": "Arona Spring In Motion",
     "casa": false,
-    "sede": "Pab. Jesús Domínguez Grillo"
+    "sede": "Pabellón Jesús Domínguez Grillo"
    },
    {
     "j": 13,
