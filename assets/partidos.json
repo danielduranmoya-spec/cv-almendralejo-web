@@ -121,7 +121,9 @@
     "h": "19:30",
     "rival": "Arona Spring In Motion",
     "casa": false,
-    "sede": "Pabellón Jesús Domínguez Grillo"
+    "sede": "Pabellón Jesús Domínguez Grillo",
+    "res": "P",
+    "marc": "0-3"
    },
    {
     "j": 13,
@@ -207,9 +209,9 @@
   "clasif": [
    [
     "Asisa Tarragona SPiSP",
-    24,
-    11,
-    9
+    27,
+    12,
+    10
    ],
    [
     "Textil Santanderina",
@@ -232,13 +234,13 @@
    [
     "Club Vigo Voleibol",
     19,
-    11,
+    12,
     7
    ],
    [
     "CVA Extremadura Tránsitos Suroeste",
     19,
-    11,
+    12,
     5
    ],
    [
@@ -255,15 +257,15 @@
    ],
    [
     "Rotogal Boiro Voleibol",
-    14,
-    11,
-    5
+    17,
+    12,
+    6
    ],
    [
     "Arona Spring In Motion",
+    15,
     12,
-    11,
-    3
+    4
    ],
    [
     "UBE L´Illa Grau",
@@ -274,7 +276,7 @@
    [
     "Barça Voleibol",
     5,
-    11,
+    12,
     1
    ]
   ],
