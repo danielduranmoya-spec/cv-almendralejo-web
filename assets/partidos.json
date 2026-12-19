@@ -220,7 +220,7 @@
    [
     "Indescar Zaragoza",
     22,
-    11,
+    12,
     7
    ],
    [
@@ -242,14 +242,14 @@
     5
    ],
    [
-    "Anaya Mayurqa Vóley Palma",
+    "Bus Leader San Roque",
     18,
-    11,
-    6
+    12,
+    7
    ],
    [
-    "Bus Leader San Roque",
-    15,
+    "Anaya Mayurqa Vóley Palma",
+    18,
     11,
     6
    ],
@@ -278,7 +278,7 @@
     1
    ]
   ],
-  "clasifNota": "tras 11 jornadas",
+  "clasifNota": "tras 12 jornadas",
   "fuente": "https://rfevb-web.dataproject.com/CompetitionStandings.aspx?ID=167&PID=203",
   "fuenteNombre": "RFEVB",
   "calendarioUrl": "https://rfevb-web.dataproject.com/CompetitionMatches.aspx?ID=167&PID=203"
